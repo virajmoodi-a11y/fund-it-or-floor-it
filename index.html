@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fund It or Floor It: a pixel VC game</title>
+<meta name="claude:search" content="A pixel-art investing game. You get a small venture fund, drive a truck past five anonymous startup pitches, flip clue tiles, write cheques, then open envelopes to see what really happened and get a fund score. Retro arcade look with peach sky, road and chunky tiles.">
+<meta name="description" content="Run a tiny VC fund. Drive through 5 real Indian startup pitches, flip 3 tiles, write a cheque, see what really happened.">
+<meta property="og:title" content="Fund It or Floor It">
+<meta property="og:description" content="Turn ₹25 Cr into how much? Drive through 5 real startup pitches and find out.">
+<meta name="theme-color" content="#FFC27A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Pixelify+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="world" aria-hidden="true">
+  <div class="cloud k1"></div><div class="cloud k2"></div><div class="cloud k3"></div>
+  <div class="skyline"></div>
+  <div class="ground"></div>
+</div>
+<main id="app" class="phone" aria-live="polite"></main>
+<noscript><p style="padding:20px">This game needs JavaScript.</p></noscript>
+<script src="data/startups.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
